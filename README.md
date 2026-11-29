@@ -32,16 +32,16 @@ apps/web        # Vite + React UI
 
 ## Scripts
 
-| Command                                                       | Description                                              |
-| ------------------------------------------------------------- | -------------------------------------------------------- |
-| `npm install`                                                 | Install all workspaces                                   |
-| `npm run dev`                                                 | Start the web app dev server                             |
-| `npm test`                                                    | Unit/component tests (Vitest, all workspaces)            |
-| `npm run test:e2e`                                            | Playwright E2E (run `npx playwright install` once first) |
-| `npm run lint` / `npm run typecheck` / `npm run format:check` | Static checks                                            |
-| `npm run build`                                               | Production build (`apps/web/dist`)                       |
-| `npm run size`                                                | Initial JS budget check (< 400 KB gzipped)               |
-| `npm run lighthouse`                                          | Lighthouse (mobile and desktop) on the build, ≥ 90       |
+| Command                                                       | Description                                                       |
+| ------------------------------------------------------------- | ----------------------------------------------------------------- |
+| `npm install`                                                 | Install all workspaces                                            |
+| `npm run dev`                                                 | Start the web app dev server                                      |
+| `npm test`                                                    | Unit/component tests (Vitest, all workspaces)                     |
+| `npm run test:e2e`                                            | Playwright E2E (run `npx playwright install` once first)          |
+| `npm run lint` / `npm run typecheck` / `npm run format:check` | Static checks                                                     |
+| `npm run build`                                               | Production build (`apps/web/dist`)                                |
+| `npm run size`                                                | Initial JS budget check (< 400 KB gzipped)                        |
+| `npm run lighthouse`                                          | Lighthouse (mobile: median of 3 runs; desktop) on the build, ≥ 90 |
 
 Requires Node ≥ 20.
 
