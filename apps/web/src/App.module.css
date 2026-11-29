@@ -147,6 +147,17 @@
   border-color: var(--accent-1);
 }
 
+.aboutLink {
+  font-size: var(--fs-sm);
+  padding: var(--sp-1) var(--sp-2);
+  color: var(--text-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.aboutLink:hover {
+  color: var(--text);
+}
+
 .check {
   display: flex;
   align-items: center;

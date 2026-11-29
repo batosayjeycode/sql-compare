@@ -15,3 +15,8 @@
 
 /index.html
   Cache-Control: no-cache
+
+# Preview and branch deployments (<hash>.sql-compare.pages.dev, <branch>.sql-compare.pages.dev)
+# must not be indexed as duplicates of production.
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
