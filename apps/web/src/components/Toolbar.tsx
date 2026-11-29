@@ -72,6 +72,17 @@ export function Toolbar() {
       >
         {theme === 'dark' ? '☀' : '☾'}
       </button>
+
+      {/* New tab, so the SQL in the editors isn't lost. */}
+      <a
+        className={styles.aboutLink}
+        href="https://allofcode.com/tools/sql-compare/"
+        target="_blank"
+        rel="noopener"
+        title="How SQL Compare works, on AllOfCode (opens in a new tab)"
+      >
+        About
+      </a>
     </div>
   );
 }
