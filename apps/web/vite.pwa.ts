@@ -37,6 +37,9 @@ const PRELOADED_FONT = /(inter|jetbrains-mono)-latin-wght-normal-[\w-]+\.woff2$/
 /** Precached font files: Latin subsets only (others load on demand). */
 const PRECACHED_FONT = /(latin|latin-ext)-wght-normal-[\w-]+\.woff2$/;
 
+/** Files for crawlers, link previews and unknown URLs, not for the app. */
+const NOT_PRECACHED = new Set(['robots.txt', 'sitemap.xml', 'og-image.png', '404.html']);
+
 async function files(dir: string): Promise<string[]> {
   const out: string[] = [];
   for (const entry of await readdir(dir, { withFileTypes: true })) {
@@ -49,6 +52,8 @@ async function files(dir: string): Promise<string[]> {
 
 function precacheable(path: string): boolean {
   if (path.endsWith('.map') || path === 'sw.js' || path === '_headers') return false;
+  // For crawlers and link previews only; the app never needs them offline.
+  if (NOT_PRECACHED.has(path)) return false;
   if (path.endsWith('.woff2') || path.endsWith('.woff')) return PRECACHED_FONT.test(path);
   return true;
 }
